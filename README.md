@@ -1,5 +1,7 @@
 # Fineprint MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fineprintcorp-fineprint-skill-014f0dcc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fineprintcorp-fineprint-skill-014f0dcc)
+
 **The pre-commit hook for agents.** Never accept terms unread.
 
 This repository contains the MCP server implementation for
